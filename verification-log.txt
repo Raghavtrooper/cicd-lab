@@ -941,3 +941,15 @@ Stage 3: Rolling Deployment & Smoke Verification	skipping	0	https://github.com/R
 $ gh run list --limit 3
 completed	failure	break status on purpose	Cloud-Native CI/CD Pipeline	test/broken-status	pull_request	46121616524	15s	2026-11-28T07:31:44Z
 completed	success	feat: initial CI/CD pipeline	Cloud-Native CI/CD Pipeline	main	push	46120865735	1m53s	2026-11-28T07:21:55Z
+2026-11-28T07:23:45.0984423Z deployment "order-service" successfully rolled out
+2026-11-28T07:23:45.9298206Z Smoke Test Passed: {"version":"f96a2d2","service":"order-service","status":"OPERATIONAL"}
+
+$ gh api .../actions/jobs/140905102136  (Stage 3 step results)
+Stage 3: Rolling Deployment & Smoke Verification
+  success  Set up job
+  success  Run actions/checkout@v4
+  success  Provision Ephemeral k3d Kubernetes Cluster
+  success  Deploy Application & Verify Rollout Status
+  success  Execute Post-Deployment HTTP Smoke Test
+  success  Post Run actions/checkout@v4
+  success  Complete job
